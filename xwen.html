@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GARASI FINN MOTOR — Bengkel & Servis Sepeda Motor</title>
+  <meta name="description" content="Bengkel motor profesional: servis rutin, tune-up, ganti oli, spooring, injeksi, dan darurat 24 jam. Booking online & cek harga paket." />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--brand:#0ea5e9;--brand-2:#0369a1;--ink:#0f172a;--muted:#475569;--bg:#f8fafc}
+    html{scroll-behavior:smooth}
+    body{font-family:'Plus Jakarta Sans',system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+    .btn-brand{background:var(--brand);border-color:var(--brand)}
+    .btn-brand:hover{background:var(--brand-2);border-color:var(--brand-2)}
+    .text-gradient{background:linear-gradient(90deg,var(--brand),#22c55e);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .shadow-soft{box-shadow:0 10px 30px rgba(2,6,23,.08)}
+    .section{padding:80px 0}
+    .badge-soft{background:rgba(14,165,233,.1);color:var(--brand)}
+    .nav-link{font-weight:600}
+    .feature-icon{width:48px;height:48px;border-radius:12px;background:#e0f2fe;display:grid;place-items:center}
+    .price-card{border:none;border-radius:20px}
+    .price-card .card-header{background:#fff;border:none;border-bottom:1px solid #e2e8f0;border-radius:20px 20px 0 0}
+    .gallery img{border-radius:16px}
+    .stat{font-weight:700;font-size:1.75rem}
+    .required:after{content:" *";color:#ef4444}
+    .footer a{color:#cbd5e1;text-decoration:none}
+    .footer a:hover{text-decoration:underline}
+    .whatsapp-fab{position:fixed;right:18px;bottom:18px;z-index:9999}
+  </style>
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg bg-white sticky-top shadow-soft">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#home">
+        <i class="bi bi-gear-fill me-2 text-primary"></i>Garasi <span class="text-primary">Finn</span> Motor
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#layanan">Layanan</a></li>
+          <li class="nav-item"><a class="nav-link" href="#harga">Harga</a></li>
+          <li class="nav-item"><a class="nav-link" href="#booking">Booking</a></li>
+          <li class="nav-item"><a class="nav-link" href="#galeri">Galeri</a></li>
+          <li class="nav-item"><a class="nav-link" href="#kontak">Kontak</a></li>
+        </ul>
+        <a href="#booking" class="btn btn-brand ms-lg-3">Booking Sekarang</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header id="home" class="section py-5">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6">
+          <span class="badge badge-soft rounded-pill mb-3"><i class="bi bi-stars me-1"></i> Bengkel Motor Terpercaya</span>
+          <h1 class="display-5 fw-bold lh-sm mb-3">Servis Cepat, Harga <span class="text-gradient">Transparan</span>, Garansi Pekerjaan</h1>
+          <p class="lead text-secondary">Dari ganti oli hingga overhaul mesin — teknisi bersertifikat, spare part bergaransi, dan ruang tunggu nyaman dengan Wi‑Fi.</p>
+          <div class="d-flex gap-2">
+            <a href="#booking" class="btn btn-brand btn-lg"><i class="bi bi-calendar-check me-2"></i>Booking Servis</a>
+            <a href="#kontak" class="btn btn-outline-secondary btn-lg"><i class="bi bi-telephone me-2"></i>Hubungi Kami</a>
+          </div>
+          <div class="d-flex gap-4 mt-4 text-secondary">
+            <div><div class="stat">10k+</div><small>Pelanggan puas</small></div>
+            <div><div class="stat">4.9</div><small>Rating Google</small></div>
+            <div><div class="stat">24/7</div><small>Darurat jalan</small></div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <img class="w-100 shadow-soft" src="c:\Users\LAB 1\Downloads\281017-tune.jpg" alt="Bengkel motor" />
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- LAYANAN -->
+  <section id="layanan" class="section bg-white">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">Layanan Kami</h2>
+        <p class="text-secondary">Pilih perawatan yang tepat untuk motor kesayangan Anda.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 shadow-soft">
+            <div class="card-body">
+              <div class="feature-icon mb-3"><i class="bi bi-droplet-half"></i></div>
+              <h5 class="card-title">Ganti Oli & Filter</h5>
+              <p class="text-secondary">Oli berkualitas OEM & full synthetic. Cek 10 titik gratis.</p>
+              <ul class="mb-3 small text-secondary">
+                <li>Oli mesin + pembersih</li>
+                <li>Reset interval servis</li>
+                <li>Garansi 14 hari</li>
+              </ul>
+              <span class="badge bg-light text-dark">Mulai Rp75.000</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 shadow-soft">
+            <div class="card-body">
+              <div class="feature-icon mb-3"><i class="bi bi-speedometer2"></i></div>
+              <h5 class="card-title">Tune-Up & Injeksi</h5>
+              <p class="text-secondary">Scanner ECU, setel CO, throttle body cleaning, dan mapping ringan.</p>
+              <ul class="mb-3 small text-secondary">
+                <li>Diagnosa komputer</li>
+                <li>Kalibrasi idle</li>
+                <li>Update software (jika tersedia)</li>
+              </ul>
+              <span class="badge bg-light text-dark">Mulai Rp120.000</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 shadow-soft">
+            <div class="card-body">
+              <div class="feature-icon mb-3"><i class="bi bi-tools"></i></div>
+              <h5 class="card-title">Perbaikan & Overhaul</h5>
+              <p class="text-secondary">Pengerjaan mesin, CVT, rem, suspensi, hingga kelistrikan.</p>
+              <ul class="mb-3 small text-secondary">
+                <li>Spare part asli & after market</li>
+                <li>Estimasi tertulis</li>
+                <li>Garansi 30–90 hari</li>
+              </ul>
+              <span class="badge bg-light text-dark">Konsultasi Gratis</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 shadow-soft">
+            <div class="card-body">
+              <div class="feature-icon mb-3"><i class="bi bi-battery-charging"></i></div>
+              <h5 class="card-title">Aki & Kelistrikan</h5>
+              <p class="text-secondary">Cek arus, penggantian aki, dan perbaikan kabel/relay.</p>
+              <span class="badge bg-light text-dark">Mulai Rp95.000</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 shadow-soft">
+            <div class="card-body">
+              <div class="feature-icon mb-3"><i class="bi bi-lightning-charge"></i></div>
+              <h5 class="card-title">Darurat 24 Jam</h5>
+              <p class="text-secondary">Bantuan mogok, ban bocor, atau aki tekor di lokasi Anda.</p>
+              <span class="badge bg-light text-dark">Telepon/WA</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 shadow-soft">
+            <div class="card-body">
+              <div class="feature-icon mb-3"><i class="bi bi-shield-check"></i></div>
+              <h5 class="card-title">Inspeksi Pra-Beli</h5>
+              <p class="text-secondary">Cek 50+ titik untuk motor bekas sebelum Anda beli.</p>
+              <span class="badge bg-light text-dark">Laporan PDF</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HARGA / PAKET -->
+  <section id="harga" class="section">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">Paket Servis Populer</h2>
+        <p class="text-secondary">Transparan, tanpa biaya tersembunyi.</p>
+      </div>
+      <div class="row g-4 align-items-stretch">
+        <div class="col-md-4">
+          <div class="card price-card h-100 shadow-soft">
+            <div class="card-header text-center py-4">
+              <h5 class="mb-1">Servis Ringan</h5>
+              <div class="display-6 fw-bold">Rp120K</div>
+              <small class="text-secondary">Bebas antri (booking)</small>
+            </div>
+            <div class="card-body">
+              <ul class="list-unstyled small mb-4">
+                <li><i class="bi bi-check2-circle me-2"></i>Ganti oli & cek busi</li>
+                <li><i class="bi bi-check2-circle me-2"></i>Setel rantai & rem</li>
+                <li><i class="bi bi-check2-circle me-2"></i>Cek tekanan ban</li>
+              </ul>
+              <a href="#booking" class="btn btn-outline-secondary w-100">Pesan Paket</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card price-card h-100 shadow-soft border border-2 border-primary">
+            <div class="card-header text-center py-4">
+              <span class="badge bg-primary mb-2">Paling Laris</span>
+              <h5 class="mb-1">Servis Lengkap</h5>
+              <div class="display-6 fw-bold">Rp250K</div>
+              <small class="text-secondary">Gratis cuci motor</small>
+            </div>
+            <div class="card-body">
+              <ul class="list-unstyled small mb-4">
+                <li><i class="bi bi-check2-circle me-2"></i>Tune-up ringan</li>
+                <li><i class="bi bi-check2-circle me-2"></i>Pembersihan throttle body</li>
+                <li><i class="bi bi-check2-circle me-2"></i>Scanner injeksi</li>
+              </ul>
+              <a href="#booking" class="btn btn-brand w-100">Pesan Paket</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card price-card h-100 shadow-soft">
+            <div class="card-header text-center py-4">
+              <h5 class="mb-1">Overhaul Mesin</h5>
+              <div class="display-6 fw-bold">Custom</div>
+              <small class="text-secondary">Sesuai kebutuhan</small>
+            </div>
+            <div class="card-body">
+              <ul class="list-unstyled small mb-4">
+                <li><i class="bi bi-check2-circle me-2"></i>Diagnosa lengkap</li>
+                <li><i class="bi bi-check2-circle me-2"></i>Estimasi tertulis</li>
+                <li><i class="bi bi-check2-circle me-2"></i>Garansi pekerjaan</li>
+              </ul>
+              <a href="#booking" class="btn btn-outline-secondary w-100">Konsultasi</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING -->
+  <section id="booking" class="section bg-white">
+    <div class="container">
+      <div class="row g-5 align-items-start">
+        <div class="col-lg-6">
+          <h2 class="fw-bold mb-3">Booking Servis</h2>
+          <p class="text-secondary">Isi formulir berikut dan tim kami akan mengonfirmasi jadwal melalui WhatsApp.</p>
+          <form id="bookingForm" class="needs-validation" novalidate>
+            <div class="mb-3">
+              <label class="form-label required">Nama</label>
+              <input type="text" class="form-control" name="Nama" required />
+              <div class="invalid-feedback">Nama Wajib Diisi.</div>
+            </div>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label required">Nomor WA</label>
+                <input type="tel" class="form-control" name="wa" placeholder="08xxxxxxxxxx" required pattern="^(\+?62|0)8[1-9][0-9]{6,11}$" />
+                <div class="invalid-feedback">Nomor WhatsApp tidak valid.</div>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label required">Tanggal</label>
+                <input type="date" class="form-control" name="Tanggal" required />
+                <div class="invalid-feedback">Tanggal Wajib Diisi.</div>
+              </div>
+            </div>
+            <div class="row g-3 mt-1">
+              <div class="col-md-6">
+                <label class="form-label required">Tipe Motor</label>
+                <select class="form-select" name="tipe" required>
+                  <option value="">Pilih</option>
+                  <option>Beat</option>
+                  <option>Vario</option>
+                  <option>Scoopy</option>
+                  <option>Mio</option>
+                </select>
+                <div class="invalid-feedback">Pilih tipe motor.</div>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Nomor Polisi</label>
+                <input type="text" class="form-control" name="nopol" placeholder="B 1234 XYZ" />
+              </div>
+            </div>
+            <div class="mt-3">
+              <label class="form-label">Keluhan</label>
+              <textarea class="form-control" name="keluhan" rows="3" placeholder="Contoh: mesin brebet saat langsam"></textarea>
+            </div>
+            <div class="form-check mt-3">
+              <input class="form-check-input" type="checkbox" id="setuju" required />
+              <label class="form-check-label" for="setuju">Saya setuju dengan <a href="#" class="text-decoration-underline">syarat & ketentuan</a></label>
+              <div class="invalid-feedback">Anda harus menyetujui S&K.</div>
+            </div>
+            <div class="d-grid d-sm-flex gap-2 mt-4">
+              <button class="btn btn-brand btn-lg" type="submit"><i class="bi bi-send me-2"></i>Kirim Permintaan</button>
+              <button class="btn btn-outline-secondary btn-lg" type="reset"><i class="bi bi-arrow-counterclockwise me-2"></i>Reset</button>
+            </div>
+          </form>
+          <div id="bookingAlert" class="alert alert-success mt-4 d-none" role="alert">
+            <i class="bi bi-check-circle me-1"></i> Terima kasih! Permintaan Anda akan kami proses. Kami akan menghubungi via WhatsApp.
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="p-4 bg-white border rounded-4 shadow-soft">
+            <h5 class="fw-bold">Jam Operasional</h5>
+            <ul class="list-unstyled small mb-4 text-secondary">
+              <li>Sen–Jum: 08.00 – 20.00</li>
+              <li>Sabtu: 08.00 – 18.00</li>
+              <li>Minggu & Tanggal Merah: Tutup</li>
+            </ul>
+            <h5 class="fw-bold">Alamat</h5>
+            <p class="small text-secondary mb-3">Jl. Cikijing, Jawa Barat</p>
+            <div class="ratio ratio-16x9 rounded-4 overflow-hidden">
+              <iframe title="Peta" src="c:\Users\LAB 1\Pictures\Screenshots\Screenshot (1).png" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONI -->
+  <section class="section">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">Apa Kata Pelanggan</h2>
+        <p class="text-secondary">Ulasan asli dari pelanggan kami.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 shadow-soft">
+            <div class="card-body">
+              <div class="d-flex align-items-center gap-3 mb-3">
+                <img src="https://i.pravatar.cc/80?img=12" class="rounded-circle" width="48" height="48" alt="Testimoni" />
+                <div>
+                  <h6 class="mb-0">Rama A.</h6>
+                  <small class="text-secondary">Yamaha NMAX</small>
+                </div>
+              </div>
+              <p class="mb-1">Servis cepat, teknisi ramah, harga sesuai. Motor jadi enteng lagi!</p>
+              <div class="text-warning"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 shadow-soft">
+            <div class="card-body">
+              <div class="d-flex align-items-center gap-3 mb-3">
+                <img src="https://i.pravatar.cc/80?img=22" class="rounded-circle" width="48" height="48" alt="Testimoni" />
+                <div>
+                  <h6 class="mb-0">Sinta P.</h6>
+                  <small class="text-secondary">Honda Beat</small>
+                </div>
+              </div>
+              <p class="mb-1">Booking online praktis, datang langsung dikerjakan. Recommended!</p>
+              <div class="text-warning"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 shadow-soft">
+            <div class="card-body">
+              <div class="d-flex align-items-center gap-3 mb-3">
+                <img src="https://i.pravatar.cc/80?img=36" class="rounded-circle" width="48" height="48" alt="Testimoni" />
+                <div>
+                  <h6 class="mb-0">Budi K.</h6>
+                  <small class="text-secondary">Suzuki Satria</small>
+                </div>
+              </div>
+              <p class="mb-1">Keluhan cepat ketemu masalahnya. Spare part lengkap.</p>
+              <div class="text-warning"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERI -->
+  <section id="galeri" class="section bg-white">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">Galeri Pengerjaan</h2>
+        <p class="text-secondary">Sekilas proses di bengkel kami.</p>
+      </div>
+      <div class="row g-3 gallery">
+        <div class="col-6 col-md-3"><img class="img-fluid" src="c:\Users\LAB 1\Downloads\img20241209150241_copy_4096x3072-20241213031206.jpg" alt="Galeri 1" /></div>
+        <div class="col-6 col-md-3"><img class="img-fluid" src="c:\Users\LAB 1\Downloads\images.jpeg" alt="Galeri 2" /></div>
+        <div class="col-6 col-md-3"><img class="img-fluid" src="c:\Users\LAB 1\Downloads\img20241209150134_copy_4096x3072-20241213031210.jpg" alt="Galeri 3" /></div>
+        <div class="col-6 col-md-3"><img class="img-fluid" src="c:\Users\LAB 1\Downloads\images pengerjaan.jpg" alt="Galeri 4" /></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section">
+    <div class="container">
+      <div class="p-5 p-md-6 bg-dark text-white rounded-4 d-flex flex-column flex-md-row align-items-center justify-content-between">
+        <div class="mb-3 mb-md-0">
+          <h3 class="fw-bold mb-1">Butuh Bantuan Darurat di Jalan?</h3>
+          <p class="mb-0 text-white-50">Tim rescue siap 24/7 untuk wilayah Jabodetabek.</p>
+        </div>
+        <a href="https://wa.me/6281234567890" class="btn btn-light btn-lg"><i class="bi bi-whatsapp me-2"></i>Hubungi via WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="kontak" class="footer bg-ink bg-dark text-white pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <h5 class="fw-bold">Garasi Finn Motor</h5>
+          <p class="text-white-50">Bengkel motor profesional dengan teknisi bersertifikat dan peralatan modern.</p>
+          <div class="d-flex gap-3">
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <h6 class="fw-bold mb-3">Kontak</h6>
+          <ul class="list-unstyled text-white-50 small">
+            <li><i class="bi bi-telephone me-2"></i>(0251) 123456</li>
+            <li><i class="bi bi-whatsapp me-2"></i>+62 812-3456-7890</li>
+            <li><i class="bi bi-envelope me-2"></i>admin@garasifinnmotor.co.id</li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h6 class="fw-bold mb-3">Jam Operasional</h6>
+          <ul class="list-unstyled text-white-50 small">
+            <li>Sen–Jum: 08.00 – 20.00</li>
+            <li>Sabtu: 08.00 – 18.00</li>
+            <li>Minggu: Tutup</li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-top border-secondary mt-4 pt-3 d-flex flex-column flex-md-row justify-content-between small text-white-50">
+        <span>© <span id="year"></span> Garasi Finn Motor. All rights reserved.</span>
+        <a href="#" class="text-white-50">Kebijakan Privasi</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WA Floating Button -->
+  <a class="btn btn-success rounded-circle whatsapp-fab" href="https://wa.me/6281234567890" target="_blank" rel="noopener" aria-label="Chat WhatsApp">
+    <i class="bi bi-whatsapp fs-4"></i>
+  </a>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Tahun dinamis
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Validasi Bootstrap
+    (() => {
+      const form = document.getElementById('bookingForm');
+      form.addEventListener('submit', (event) => {
+        if (!form.checkValidity()) {
+          event.preventDefault();
+          event.stopPropagation();
+        } else {
+          event.preventDefault();
+          const data = Object.fromEntries(new FormData(form).entries());
+          const pesan = encodeURIComponent(
+            `Halo, saya ${data.nama}.\n`+
+            `Ingin booking servis pada ${data.tanggal}.\n`+
+            `Tipe: ${data.tipe || '-'}, Nopol: ${data.nopol || '-'}\n`+
+            `Keluhan: ${data.keluhan || '-'}\n`+
+            `No WA: ${data.wa}`
+          );
+          const nomor = (data.wa || '').replace(/\D/g,'');
+          const targetWA = `https://wa.me/${nomor.startsWith('0') ? '62'+nomor.slice(1) : (nomor.startsWith('62') ? nomor : '62'+nomor)}?text=${pesan}`;
+          window.open(targetWA, '_blank');
+          document.getElementById('bookingAlert').classList.remove('d-none');
+          form.reset();
+          form.classList.remove('was-validated');
+          return;
+        }
+        form.classList.add('was-validated');
+      }, false);
+    })();
+  </script>
+</body>
+</html>
